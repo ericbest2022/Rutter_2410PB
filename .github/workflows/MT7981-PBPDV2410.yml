@@ -66,8 +66,6 @@ jobs:
         sudo -E apt-get clean
  
         chmod +x $ENV_SH && $ENV_SH
-        sudo rm -rf /etc/apt/sources.list.d/*
-        sudo rm -rf /var/lib/apt/lists/*
 
         # 设置时区
         sudo timedatectl set-timezone "$TZ"
